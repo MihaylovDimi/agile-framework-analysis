@@ -40,3 +40,23 @@ Sources: Week 8 lecture slides; Beck et al. (2001); Agile Business Consortium (2
 **Risk 2: Safety and regulatory compliance.** As the software controls a medical ventilator, a single defect could put patients' lives at risk, which places the project at the highest level of criticality, Loss of Life. Scrum provides a framework for managing development but does not prescribe specific technical practices such as TDD, acceptance testing or pair programming. It also does not define the level of documentation and requirements traceability needed to demonstrate compliance with medical device regulations. Without additional engineering practices and proper documentation, the team could deliver software with undetected defects or fail to provide enough evidence of its safety when seeking regulatory approval.
 
 Sources: Week 8 lecture slides; Schwaber and Sutherland (2020).
+
+## Task 5: People over Process
+
+Martin (2013) states that people, not process or technology, are the first-order effect on a project's outcome. I believe DSDM supports people rather than simply imposing a process. Its principles "Collaborate" and "Communicate continuously and clearly" encourage regular communication between developers and the Business Ambassador. In the ventilator project, developers and medical specialists would work together to agree on MoSCoW priorities. Within each Timebox, the team decides how to complete the work rather than being told how to do it. Pair programming would also help developers share their knowledge and reduce dependency on individual team members. This encourages the development of a gelled team based on trust and cooperation.
+
+## Reflection Questions
+
+### 1. Framework Flexibility
+
+Knowing only one Agile framework can lead to applying the same approach to every project, regardless of its requirements. From today's analysis, I understood that standard Scrum might not be sufficient for a safety-critical project with a fixed regulatory deadline. A framework with too many processes can waste time on a small project, while an approach with insufficient controls can increase the risk of defects in a high-risk project. I believe a software engineer should understand different frameworks and select an approach based on team size, project complexity, risk and deadlines.
+
+### 2. Safety Criticality
+
+DSDM provides additional protection for quality through its principle "Never compromise quality". If time becomes limited, lower-priority requirements can be removed instead of reducing testing. MoSCoW helps protect essential safety requirements, while the principle "Demonstrate control" supports progress monitoring and regulatory evidence. FDD also supports quality through design and code inspections during its Design by Feature and Build by Feature stages. Although Scrum has a Definition of Done, it does not prescribe specific engineering practices. For high-risk projects, I would combine DSDM with technical practices such as TDD and pair programming.
+
+### 3. Sustainable Pace
+
+Choosing the wrong framework can negatively affect the team's working pace. Too many meetings and unnecessary documentation can slow down development, while poor scope management can lead to overtime before a deadline. Without good technical practices, the code can become rigid and fragile, making developers afraid to introduce changes. Agile Principle 8 states: "Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely." I believe that selecting a suitable framework and using realistic estimates based on team velocity can help prevent excessive commitments and burnout.
+
+Sources: Week 8 lecture slides; Martin (2013); Beck et al. (2001); Agile Business Consortium (2014); Schwaber and Sutherland (2020).
