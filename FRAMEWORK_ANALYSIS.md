@@ -19,3 +19,12 @@ Source: Week 8 lecture slides; Martin (2013).
 3. **Prioritisation.** In Scrum, the Product Owner orders the Product Backlog based on factors such as business value, without mandatory priority categories. DSDM uses the MoSCoW technique, which divides requirements into Must have, Should have, Could have and Won't have for now. For example, adding tasks to a list could be a Must have requirement, while a search feature could be a Could have requirement that can be dropped if time is limited.
 
 Sources: Week 8 lecture slides; Schwaber and Sutherland (2020).
+
+
+## Task 3: Scenario Evaluation
+
+**Risk 1: Fixed deadline and changing requirements.** One of the main risks in this scenario is meeting the government deadline while requirements continue to change during testing. Although Scrum allows changes to the Product Backlog and adjustments to the Sprint scope, it does not provide a specific prioritisation technique to protect the overall project deadline. As new requirements are added, the amount of work may grow beyond what the 20 developers can complete in the available time. This could result in missing the regulatory deadline or putting pressure on developers to work faster, potentially affecting the quality and safety of the software.
+
+**Risk 2: Safety and regulatory compliance.** As the software controls a medical ventilator, a single defect could put patients' lives at risk, which places the project at the highest level of criticality, Loss of Life. Scrum provides a framework for managing development but does not prescribe specific technical practices such as TDD, acceptance testing or pair programming. It also does not define the level of documentation and requirements traceability needed to demonstrate compliance with medical device regulations. Without additional engineering practices and proper documentation, the team could deliver software with undetected defects or fail to provide enough evidence of its safety when seeking regulatory approval.
+
+Sources: Week 8 lecture slides; Schwaber and Sutherland (2020).
